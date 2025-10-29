@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Special Proposal</title>
+  <style>
+    /* page reset & fonts */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f8ff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: #333;
+    }
+
+    /* container */
+    .container {
+      text-align: center;
+      background: #fff;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      max-width: 320px;
+      width: 100%;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    /* buttons */
+    .btn {
+      padding: 0.6rem 1.2rem;
+      margin: 0 0.5rem;
+      font-size: 1rem;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    #yes {
+      background: #28a745;
+      color: #fff;
+    }
+    #yes:hover {
+      transform: scale(1.1);
+      background: #218838;
+    }
+    #no {
+      background: #dc3545;
+      color: #fff;
+    }
+    #no:hover {
+      transform: scale(1.1);
+      background: #c82333;
+    }
+
+    /* message */
+    #message {
+      margin-top: 1.5rem;
+      font-size: 1.1rem;
+      min-height: 1.4em;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Will you marry my girlfriend?</h1>
+    <div id="buttons">
+      <button id="yes" class="btn">Yes</button>
+      <button id="no" class="btn">No</button>
+    </div>
+    <p id="message"></p>
+  </div>
+
+  <script>
+    const btnYes = document.getElementById('yes');
+    const btnNo = document.getElementById('no');
+    const buttonsDiv = document.getElementById('buttons');
+    const msg = document.getElementById('message');
+
+    btnYes.addEventListener('click', () => {
+      buttonsDiv.style.display = 'none';
+      msg.textContent = 'love you baby😍';
+    });
+
+    btnNo.addEventListener('click', () => {
+      buttonsDiv.style.display = 'none';
+      msg.textContent = 'Skipping… maybe next time.';
+    });
+  </script>
+</body>
+</html>
